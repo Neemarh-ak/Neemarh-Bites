@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Neemarh Bites Restaurant - savor authentic meals, a warm atmosphere, and fresh African flavors in Lagos. Reserve a table or explore our menu online."
+    />
+    <meta name="theme-color" content="#ff6b35" />
+    <title>Neemarh Bites Restaurant | Fresh African Flavors</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/x-icon" href="./Restaurant img/flogo.jpg" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar container">
+        <a href="#home" class="brand">
+          <img
+            src="./Restaurant img/flogo.jpg"
+            alt="Neemarh Bites logo"
+            loading="lazy"
+            decoding="async"
+          />
+          <div>
+            <span class="brand-title">Neemarh Bites</span>
+            <small>Fresh African flavors</small>
+          </div>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#reservation" class="btn nav-btn">Reserve Table</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-text">
+          <span class="eyebrow">Welcome to Neemarh Bites</span>
+          <h1>Delicious meals, warm ambience, and unforgettable taste.</h1>
+          <p>
+            Enjoy signature dishes made with premium ingredients, authentic
+            spices, and a friendly restaurant experience.
+          </p>
+          <ul class="hero-list">
+            <li>Locally sourced ingredients</li>
+            <li>Modern dining with warm hospitality</li>
+            <li>Carefully curated flavor combinations</li>
+          </ul>
+          <div class="hero-actions">
+            <a href="#menu" class="btn">Explore Menu</a>
+            <a href="#reservation" class="btn btn-secondary">Book a Table</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img
+            src="./Restaurant img/peppersoup.jpg"
+            alt="Steaming bowl of pepper soup"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="container section-content">
+          <div class="section-header">
+            <span class="eyebrow">About Us</span>
+            <h2>Passion for flavour, comfort, and hospitality</h2>
+          </div>
+          <p>
+            Neemarh Bites brings together beloved African classics and modern
+            comfort food prepared fresh every day. From vibrant spice blends to
+            juicy grilled favourites, our menu is crafted to delight every
+            guest.
+          </p>
+        </div>
+      </section>
+
+      <section class="menu" id="menu">
+        <div class="container section-content">
+          <div class="section-header">
+            <span class="eyebrow">Menu Highlights</span>
+            <h2>Our signature dishes</h2>
+          </div>
+          <div class="menu-container">
+            <article class="menu-card">
+              <img
+                src="./Restaurant img/jollof.jpg"
+                alt="Plate of Jollof rice with chicken and plantain"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="menu-card-body">
+                <h3>Classic Jollof Rice</h3>
+                <div class="menu-card-meta">
+                  <span class="menu-icon">📍</span>
+                  <span>Served with plantain</span>
+                </div>
+                <p>
+                  Spiced tomato rice served with grilled chicken, crunchy
+                  plantains, and fresh salad.
+                </p>
+                <span class="price">&#x20A6;4,500</span>
+              </div>
+            </article>
+            <article class="menu-card">
+              <img
+                src="./Restaurant img/pasta.jpg"
+                alt="Creamy Alfredo pasta with herbs"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="menu-card-body">
+                <h3>Creamy Alfredo Pasta</h3>
+                <div class="menu-card-meta">
+                  <span class="menu-icon">🍝</span>
+                  <span>Rich and creamy</span>
+                </div>
+                <p>
+                  Rich parmesan sauce tossed with al dente pasta and finished
+                  with fragrant herbs.
+                </p>
+                <span class="price">&#x20A6;5,200</span>
+              </div>
+            </article>
+            <article class="menu-card">
+              <img
+                src="./Restaurant img/burger.jpg"
+                alt="Gourmet beef burger with fries"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="menu-card-body">
+                <h3>Gourmet Beef Burger</h3>
+                <div class="menu-card-meta">
+                  <span class="menu-icon">📞</span>
+                  <span>Call to order</span>
+                </div>
+                <p>
+                  Juicy beef patty with crisp vegetables, melted cheese, and a
+                  side of seasoned fries.
+                </p>
+                <span class="price">&#x20A6;3,800</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="reservation" id="reservation">
+        <div class="container section-content reservation-grid">
+          <div>
+            <span class="eyebrow">Reserve a table</span>
+            <h2>Book your next meal with us</h2>
+            <p>
+              Secure a comfortable table in advance and enjoy a relaxed dining
+              experience with friends and family.
+            </p>
+          </div>
+          <form class="reservation-form">
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Your name" />
+            <label for="date">Date</label>
+            <input id="date" type="date" />
+            <label for="people">Guests</label>
+            <input id="people" type="number" min="1" max="12" value="2" />
+            <label for="message">Special request</label>
+            <textarea
+              id="message"
+              rows="4"
+              placeholder="Any dietary requests?"
+            ></textarea>
+            <button type="submit" class="btn">Request Reservation</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="container section-content">
+          <div class="section-header">
+            <span class="eyebrow">Get in touch</span>
+            <h2>Visit us or call for orders</h2>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-card">
+              <h3>Location</h3>
+              <p><span class="contact-icon">📍</span> Kudu 4, Lagos, Nigeria</p>
+            </div>
+            <div class="contact-card">
+              <h3>Opening Hours</h3>
+              <p>Mon - Sun: 10:00 AM - 10:00 PM</p>
+            </div>
+            <div class="contact-card">
+              <h3>Phone</h3>
+              <p><span class="contact-icon">📞</span> +234 3560 0528</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-container">
+        <div>
+          <h3>Neemarh Bites</h3>
+          <p>Serving happiness on a plate since 2014.</p>
+        </div>
+        <div>
+          <p>&copy; 2026 Neemarh Bites. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const toggleButton = document.querySelector(".nav-toggle");
+      const navLinks = document.querySelector(".nav-links");
+      toggleButton?.addEventListener("click", () => {
+        const expanded = toggleButton.getAttribute("aria-expanded") === "true";
+        toggleButton.setAttribute("aria-expanded", String(!expanded));
+        navLinks.classList.toggle("nav-open");
+      });
+    </script>
+  </body>
+</html>
